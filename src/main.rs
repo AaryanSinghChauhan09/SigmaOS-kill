@@ -30,11 +30,36 @@ fn main() -> ExitCode {
                 }
             }
         } else {
-            for n in 1..32 {
+            // GNU layout: " NN) SIGNAME" tab-separated, five per line.
+            let mut entries: Vec<String> = Vec::new();
+            for n in 1..=31 {
                 if let Some(name) = signal_name(n) {
-                    println!("{name}");
+                    entries.push(format!("{n:2}) SIG{name}"));
                 }
             }
+            for n in 34..=64 {
+                let name = if n == 34 {
+                    "RTMIN".to_string()
+                } else if n <= 49 {
+                    format!("RTMIN+{}", n - 34)
+                } else if n == 64 {
+                    "RTMAX".to_string()
+                } else {
+                    format!("RTMAX-{}", 64 - n)
+                };
+                entries.push(format!("{n:2}) SIG{name}"));
+            }
+            for (i, e) in entries.iter().enumerate() {
+                if i > 0 {
+                    if i % 5 == 0 {
+                        println!();
+                    } else {
+                        print!("\t");
+                    }
+                }
+                print!("{e}");
+            }
+            println!();
         }
         return ExitCode::SUCCESS;
     }

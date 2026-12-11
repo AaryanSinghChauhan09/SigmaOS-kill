@@ -57,7 +57,7 @@ pub fn signal_number(name: &str) -> Option<i32> {
 pub fn send_signal(pid: i32, sig: i32) -> io::Result<()> {
     let s = Signal::from_named_raw(sig)
         .ok_or_else(|| io::Error::new(io::ErrorKind::InvalidInput, "bad signal"))?;
-    let p = Pid::from_raw(pid)
-        .ok_or_else(|| io::Error::new(io::ErrorKind::InvalidInput, "bad pid"))?;
-    kill_process(p, s).map_err(|e| io::Error::new(io::ErrorKind::Other, e.to_string()))
+    let p =
+        Pid::from_raw(pid).ok_or_else(|| io::Error::new(io::ErrorKind::InvalidInput, "bad pid"))?;
+    kill_process(p, s).map_err(|e| io::Error::other(e.to_string()))
 }

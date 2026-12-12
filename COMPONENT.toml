@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-kill"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "kill(1)-compatible process signal sender"
+upstream = []
+
+[contract]
+provides = ["kill"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"

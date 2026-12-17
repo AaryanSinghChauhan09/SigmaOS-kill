@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - kill(1)-compatible process signal sender
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-kill-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kill-maintenance
-description: Maintain SigmaOS-kill (system): kill(1)-compatible process signal sender
+description: "Maintain SigmaOS-kill (system): kill(1)-compatible process signal sender"
 ---
 
 # SigmaOS-kill Maintenance & Parity Skill

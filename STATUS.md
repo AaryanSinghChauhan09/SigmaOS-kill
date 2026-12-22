@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  kill
+- Provides:  `kill`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

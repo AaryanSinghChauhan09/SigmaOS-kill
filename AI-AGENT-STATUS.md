@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-kill
 - **Description:** kill(1)-compatible process signal sender
-- **Implementation:** Rust — 3 source file(s), ~220 LOC + 1 shell script(s), ~4 LOC
+- **Implementation:** Rust — 3 source file(s), ~1401 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** skills: add Debian/Mint parity, testing, and docs/security AI agent skills (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** docs: sync component descriptions and repository metadata (2026-12-24)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 

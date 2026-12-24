@@ -6,6 +6,7 @@ rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "kill(1)-compatible process signal sender"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kill"
 publish = false
 
 [lib]
@@ -18,6 +19,7 @@ name = "kill"
 path = "src/main.rs"
 
 [dependencies]
+libc = "0.2"
 rustix = { version = "1", features = ["process"] }
 
 [dev-dependencies]

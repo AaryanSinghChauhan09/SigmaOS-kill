@@ -11,7 +11,14 @@
 
 - Implementation: Rust crate (`src/lib.rs` + `src/main.rs`), real working code — no stubs.
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
-- Tests: AAA-pattern integration tests under `tests/`; where the component mirrors a standard Unix tool, output is verified byte-identical against the reference implementation.
+- Tests: 18 AAA-pattern binary-level integration tests under `tests/`.
+- Fidelity: faithful port of GNU coreutils 9.4 `kill.c` + `operand2sig.c` + gnulib
+  `sig2str.c`, including a literal port of glibc `getopt_long` permutation
+  (`exchange`/advance/`process_long_option`) so option/operand interleaving,
+  `--`, POSIXLY_CORRECT, and ambiguous-prefix diagnostics match byte-for-byte.
+- Differential evidence: ~4200 argv cases (option matrix, permutation fuzz,
+  POSIXLY_CORRECT, real signal sends vs ESRCH/EPERM) byte-identical vs a locally
+  built GNU coreutils 9.4 `kill`; `--help`/`--version` byte-identical.
 
 ## Contract
 

@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: kill(1)-compatible process signal sender
- kill(1)-compatible process signal sender
+ SigmaOS component: kill(1)-compatible process signal sender
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

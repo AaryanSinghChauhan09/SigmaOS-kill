@@ -1,0 +1,1 @@
+**SigmaOS-kill** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kill) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-kill/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

@@ -1,6 +1,7 @@
 ## SigmaOS-kill
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kill — Development Plan
 - [kill_Wiki](kill_Wiki.md) — SigmaOS-kill Component Wiki
 
 ## Fleet
